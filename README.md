@@ -1,6 +1,6 @@
 # Abdellatif Kebraoui
 
-I'm a full-stack engineer and co-founder of One Peak Agency. I build SaaS products, mobile apps, and AI workflows that let people check where an answer came from and review it before acting on it.
+I'm a full-stack engineer - Claude & codex power user. I build SaaS products, mobile apps, and AI workflows that let people check where an answer came from and review it before acting on it.
 
 ## Featured projects
 
@@ -12,7 +12,7 @@ The local demo uses fictional applicants and runs with mock AI and email deliver
 
 [Candidate review screenshot](https://github.com/sbaka/ai-recruitement/blob/master/docs/upwork-screenshots/02-ai-candidate-review.jpg) · [Run the demo](https://github.com/sbaka/ai-recruitement#run-locally)
 
-### Clinical Notes Assistant
+### [Clinical Notes Assistant](https://github.com/sbaka/ai-syntethics)
 
 A synthetic-data prototype that answers questions about past visits and drafts SOAP notes. Answers and draft statements link to their source lines in the transcript. When the record lacks evidence, the assistant can say so. Built with FastAPI, hybrid retrieval, and Cloudflare Workers AI. Source code is private.
 
